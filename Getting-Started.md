@@ -1,3 +1,5 @@
+Here you can find information on how to extend this core to make your own modules using AWARE core. Modules are usually meant to be sensors.
+
 After creating your android module add the lines below in your root `build.gradle` at the end of repositories:
 
 ```gradle
